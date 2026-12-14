@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold">Gaussian overlap runtime by batch size</text>
+<text x="500" y="62" text-anchor="middle" font-family="Arial" font-size="13">Median of 101 runs after 5 warm-ups; NVIDIA GeForce GTX 1650, double precision</text>
+<line x1="100.00" y1="105" x2="100.00" y2="555" stroke="#dddddd"/>
+<text x="100.00" y="579" text-anchor="middle" font-family="Arial" font-size="12">1</text>
+<line x1="259.64" y1="105" x2="259.64" y2="555" stroke="#dddddd"/>
+<text x="259.64" y="579" text-anchor="middle" font-family="Arial" font-size="12">10</text>
+<line x1="419.27" y1="105" x2="419.27" y2="555" stroke="#dddddd"/>
+<text x="419.27" y="579" text-anchor="middle" font-family="Arial" font-size="12">100</text>
+<line x1="578.91" y1="105" x2="578.91" y2="555" stroke="#dddddd"/>
+<text x="578.91" y="579" text-anchor="middle" font-family="Arial" font-size="12">1k</text>
+<line x1="738.55" y1="105" x2="738.55" y2="555" stroke="#dddddd"/>
+<text x="738.55" y="579" text-anchor="middle" font-family="Arial" font-size="12">10k</text>
+<line x1="898.19" y1="105" x2="898.19" y2="555" stroke="#dddddd"/>
+<text x="898.19" y="579" text-anchor="middle" font-family="Arial" font-size="12">100k</text>
+<line x1="965.00" y1="105" x2="965.00" y2="555" stroke="#dddddd"/>
+<text x="965.00" y="579" text-anchor="middle" font-family="Arial" font-size="12">262k</text>
+<line x1="100" y1="504.81" x2="965" y2="504.81" stroke="#dddddd"/>
+<text x="88" y="508.81" text-anchor="end" font-family="Arial" font-size="12">0.1</text>
+<line x1="100" y1="434.46" x2="965" y2="434.46" stroke="#dddddd"/>
+<text x="88" y="438.46" text-anchor="end" font-family="Arial" font-size="12">1</text>
+<line x1="100" y1="364.10" x2="965" y2="364.10" stroke="#dddddd"/>
+<text x="88" y="368.10" text-anchor="end" font-family="Arial" font-size="12">10</text>
+<line x1="100" y1="293.74" x2="965" y2="293.74" stroke="#dddddd"/>
+<text x="88" y="297.74" text-anchor="end" font-family="Arial" font-size="12">100</text>
+<line x1="100" y1="223.38" x2="965" y2="223.38" stroke="#dddddd"/>
+<text x="88" y="227.38" text-anchor="end" font-family="Arial" font-size="12">1k</text>
+<line x1="100" y1="153.02" x2="965" y2="153.02" stroke="#dddddd"/>
+<text x="88" y="157.02" text-anchor="end" font-family="Arial" font-size="12">10k</text>
+<line x1="100" y1="105" x2="100" y2="555" stroke="#333333"/>
+<line x1="100" y1="555" x2="965" y2="555" stroke="#333333"/>
+<text x="532.50" y="614" text-anchor="middle" font-family="Arial" font-size="14">Batch size (pairs, log scale)</text>
+<text x="25" y="330.00" text-anchor="middle" font-family="Arial" font-size="14" transform="rotate(-90 25 330.00)">Median runtime (microseconds, log scale)</text>
+<polyline points="100.00,523.97 292.22,447.61 388.33,405.63 484.44,360.32 579.12,317.28 608.67,302.49 628.61,296.15 656.72,290.50 676.67,272.07 704.78,258.19 724.72,250.06 740.19,243.83 752.83,240.69 772.78,231.73 868.89,186.21 965.00,136.03" fill="none" stroke="#2166ac" stroke-width="2.5"/>
+<circle cx="100.00" cy="523.97" r="4" fill="#2166ac"/>
+<circle cx="292.22" cy="447.61" r="4" fill="#2166ac"/>
+<circle cx="388.33" cy="405.63" r="4" fill="#2166ac"/>
+<circle cx="484.44" cy="360.32" r="4" fill="#2166ac"/>
+<circle cx="579.12" cy="317.28" r="4" fill="#2166ac"/>
+<circle cx="608.67" cy="302.49" r="4" fill="#2166ac"/>
+<circle cx="628.61" cy="296.15" r="4" fill="#2166ac"/>
+<circle cx="656.72" cy="290.50" r="4" fill="#2166ac"/>
+<circle cx="676.67" cy="272.07" r="4" fill="#2166ac"/>
+<circle cx="704.78" cy="258.19" r="4" fill="#2166ac"/>
+<circle cx="724.72" cy="250.06" r="4" fill="#2166ac"/>
+<circle cx="740.19" cy="243.83" r="4" fill="#2166ac"/>
+<circle cx="752.83" cy="240.69" r="4" fill="#2166ac"/>
+<circle cx="772.78" cy="231.73" r="4" fill="#2166ac"/>
+<circle cx="868.89" cy="186.21" r="4" fill="#2166ac"/>
+<circle cx="965.00" cy="136.03" r="4" fill="#2166ac"/>
+<line x1="100" y1="83" x2="128" y2="83" stroke="#2166ac" stroke-width="3"/>
+<text x="135" y="87" font-family="Arial" font-size="13">CPU baseline</text>
+<polyline points="100.00,337.92 292.22,345.41 388.33,344.06 484.44,334.21 579.12,332.78 608.67,331.98 628.61,332.39 656.72,332.60 676.67,331.91 704.78,315.46 724.72,314.46 740.19,307.71 752.83,308.94 772.78,298.72 868.89,260.81 965.00,220.81" fill="none" stroke="#b2182b" stroke-width="2.5"/>
+<circle cx="100.00" cy="337.92" r="4" fill="#b2182b"/>
+<circle cx="292.22" cy="345.41" r="4" fill="#b2182b"/>
+<circle cx="388.33" cy="344.06" r="4" fill="#b2182b"/>
+<circle cx="484.44" cy="334.21" r="4" fill="#b2182b"/>
+<circle cx="579.12" cy="332.78" r="4" fill="#b2182b"/>
+<circle cx="608.67" cy="331.98" r="4" fill="#b2182b"/>
+<circle cx="628.61" cy="332.39" r="4" fill="#b2182b"/>
+<circle cx="656.72" cy="332.60" r="4" fill="#b2182b"/>
+<circle cx="676.67" cy="331.91" r="4" fill="#b2182b"/>
+<circle cx="704.78" cy="315.46" r="4" fill="#b2182b"/>
+<circle cx="724.72" cy="314.46" r="4" fill="#b2182b"/>
+<circle cx="740.19" cy="307.71" r="4" fill="#b2182b"/>
+<circle cx="752.83" cy="308.94" r="4" fill="#b2182b"/>
+<circle cx="772.78" cy="298.72" r="4" fill="#b2182b"/>
+<circle cx="868.89" cy="260.81" r="4" fill="#b2182b"/>
+<circle cx="965.00" cy="220.81" r="4" fill="#b2182b"/>
+<line x1="360" y1="83" x2="388" y2="83" stroke="#b2182b" stroke-width="3"/>
+<text x="395" y="87" font-family="Arial" font-size="13">GPU kernel only</text>
+<polyline points="100.00,307.14 292.22,309.60 388.33,308.59 484.44,304.86 579.12,285.23 608.67,281.66 628.61,283.05 656.72,282.81 676.67,271.21 704.78,259.06 724.72,258.30 740.19,251.82 752.83,243.33 772.78,241.93 868.89,198.22 965.00,162.60" fill="none" stroke="#1b7837" stroke-width="2.5"/>
+<circle cx="100.00" cy="307.14" r="4" fill="#1b7837"/>
+<circle cx="292.22" cy="309.60" r="4" fill="#1b7837"/>
+<circle cx="388.33" cy="308.59" r="4" fill="#1b7837"/>
+<circle cx="484.44" cy="304.86" r="4" fill="#1b7837"/>
+<circle cx="579.12" cy="285.23" r="4" fill="#1b7837"/>
+<circle cx="608.67" cy="281.66" r="4" fill="#1b7837"/>
+<circle cx="628.61" cy="283.05" r="4" fill="#1b7837"/>
+<circle cx="656.72" cy="282.81" r="4" fill="#1b7837"/>
+<circle cx="676.67" cy="271.21" r="4" fill="#1b7837"/>
+<circle cx="704.78" cy="259.06" r="4" fill="#1b7837"/>
+<circle cx="724.72" cy="258.30" r="4" fill="#1b7837"/>
+<circle cx="740.19" cy="251.82" r="4" fill="#1b7837"/>
+<circle cx="752.83" cy="243.33" r="4" fill="#1b7837"/>
+<circle cx="772.78" cy="241.93" r="4" fill="#1b7837"/>
+<circle cx="868.89" cy="198.22" r="4" fill="#1b7837"/>
+<circle cx="965.00" cy="162.60" r="4" fill="#1b7837"/>
+<line x1="620" y1="83" x2="648" y2="83" stroke="#1b7837" stroke-width="3"/>
+<text x="655" y="87" font-family="Arial" font-size="13">GPU including transfers</text>
+</svg>
